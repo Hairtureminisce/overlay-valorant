@@ -1,0 +1,7 @@
+* linguist-vendored=false
+*.md linguist-documentation=true
+*.go linguist-language=Go linguist-detectable=true
+*.js linguist-language=JavaScript linguist-detectable=true
+*.py linguist-language=Python linguist-detectable=true
+# tfnx-7098
+# k4tqd8
