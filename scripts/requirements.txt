@@ -1,0 +1,5 @@
+# runtime pins for overlay-valorant (zpfp-0b482b)
+click>=8,<9
+tomli; python_version < '3.11'
+# 2g8k-d89d
+# 5c6thr
